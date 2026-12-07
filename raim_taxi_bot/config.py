@@ -1,0 +1,3 @@
+BOT_TOKEN = "9180512778:AAEClPYFsTexAkpRGUMh4wgX152O6Arf5GQ"
+
+ADMIN_IDS = [1730530238]  # Adminlarning Telegram ID raqamlari
